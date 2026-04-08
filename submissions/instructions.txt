@@ -1,0 +1,15 @@
+HACKSPHERE LEAGUE 2026 - AI for Offline India
+THE INNOVATOR'S SUMMIT (Final Phase)
+
+--------------------------------------------------
+📌 FINAL SUBMISSION DEADLINE:
+Date: 13/04/2026 
+Time: Up to 10:00 PM
+--------------------------------------------------
+
+INSTRUCTIONS FOR TEAMS:
+1. DO NOT edit or delete this file.
+2. Create a NEW folder inside this 'submissions/' directory.
+3. Folder Name: Use your Official Team Name (e.g., 'submissions/Team_Offline_Vision/').
+4. Content: Upload your source code, prototype files, and the final README.md.
+5. Action: Commit your changes to your fork and open a Pull Request (PR).
